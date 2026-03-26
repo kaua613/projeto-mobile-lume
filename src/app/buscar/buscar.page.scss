@@ -1,0 +1,130 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #121212;
+  color: #fff;
+}
+
+ion-header {
+  --background: #121212;
+  border-bottom: 1px solid #333;
+}
+
+ion-toolbar {
+  --background: #121212;
+  --color: #ffc800;
+}
+
+ion-title {
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #ffc800;
+}
+
+ion-content.buscar-content {
+  --background: #1f1f1f;
+  --color: white;
+  --icon-color: #ffc800;
+  --placeholder-color: #ccc;
+  padding: 1rem;
+  padding-bottom: 120px; // espaço extra pro rodapé
+  box-sizing: border-box;
+  overflow-y: auto;
+  flex: 1;
+}
+
+ion-list {
+  background: #1f1f1f;
+  border-radius: 8px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.8);
+  padding: 0.5rem 0;
+}
+
+ion-item {
+  --background: #222;
+  margin: 0.5rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ffc800aa;
+  color: #eee;
+}
+
+ion-label h2 {
+  color: #ffc800;
+  font-size: 1.2rem;
+  margin-bottom: 4px;
+}
+
+ion-label p {
+  font-size: 0.85rem;
+  color: #bbb;
+  margin: 0;
+}
+
+ion-thumbnail img {
+  width: 64px;
+  height: 96px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.sem-resultados {
+  text-align: center;
+  color: #ff6b6b;
+  font-size: 1rem;
+  margin-top: 2rem;
+}
+
+/* Rodapé fixo */
+.breadcrumb-container {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: #1e1e1e;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px 0;
+  font-size: 1.5rem;
+  z-index: 1000;
+  border-top: 1px solid #444;
+}
+
+.breadcrumb-container a {
+  color: white;
+  text-decoration: none;
+  padding: 5px 10px;
+  transition: background-color 0.2s ease;
+  border-radius: 8px;
+}
+
+.breadcrumb-container a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.separator {
+  display: none;
+}
+
+@media (min-width: 600px) {
+  .breadcrumb-container {
+    justify-content: center;
+    gap: 1.5rem;
+    font-size: 1.6rem;
+    padding-bottom: calc(env(safe-area-inset-bottom) + 60px);
+  }
+
+  .separator {
+    display: inline;
+    color: #888;
+  }
+}
+
+@media (min-width: 1024px) {
+  .breadcrumb-container {
+    font-size: 1.6rem;
+    padding: 12px 0;
+  }
+}
